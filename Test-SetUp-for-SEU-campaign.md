@@ -1,4 +1,4 @@
-## Test SetUp for SEU campaign
+## Test SetUp
 <p align="center"><img src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/f5bee547-a5f7-460b-9911-b619c961c8ea"></p>
 
 ### Shift register for SEU tests
@@ -25,5 +25,7 @@ The Arty A7 has four Pmod connectors are assigned as following:<br>
 | **Pin 9** | [A18] din[5]           | [K15]                  | [T13]            | [H2] din[3]  | 
 | **Pin 10** | [**K16**] _shift_simple_ | ss_enc_out[2] [J15] | [U13]            | [G2] dout[3] | 
 </div>
+
 ## MOPS-HUB Measurement Board
 
+About The Board
