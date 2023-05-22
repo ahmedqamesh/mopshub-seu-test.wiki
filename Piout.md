@@ -1,28 +1,29 @@
-<style>
-r { color: Red }
-b { color: Blue }
-g { color: Green }
-</style>
+## Test SetUp for SEU campaign
+<p align="center"><img src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/f5bee547-a5f7-460b-9911-b619c961c8ea"></p>
+
+### Shift register for SEU tests
+A test logic was implemented to compare the TMR logic with simple logic and to measure the SEU rate. This test logic is made of two shift registers (**3000 bits** in length), where one has no redundancy while the other implements full triplication.
+There are three inputs: _shift_data_, _shift_mode_ and _shift_clk_, and two outputs: _shift_simple_ and _shift_TMR_. The signal applied at the data input is shifted through both registers at each rising edge of the clock if the mode is set. Each register stores the current value if the mode is at ‘0’.
+
+## Data Generator ([Arty A7](https://digilent.com/reference/programmable-logic/arty-a7/reference-manual))
+The setup uses an ARTY board.with an ARTIX-7 FPGA as control unit (Data Generator). The input/output signals of interest are routed out using an adapter board which can assign the needed data signals from different Pmods into a 14-pin Box connector.
+
+<p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/cdd2cfce-6c05-40c2-8396-8390e768218a"></p>
+
+The Arty A7 has four Pmod connectors are assigned as following:<br>
+<div align="center">
 
 | -- | Pmod JA | Pmod JB | Pmod JC | Pmod JD| 
 | -- | -- | -- | -- | -- |
-| **Pmod Type** | **Standard** | **High-Speed** | **High-Speed** | **Standard** | 
-| **Pin 1**|  [**G13**] dout[4]| E15 | U12 | D4 | 
-| **Pin 2**|  [**B11**] <font color='blue'>shift_mode</font> | E16 | V12 | D3 | 
-| **Pin 3** | [**A11**] din[4] | D15 | V10 | F4 | 
-| **Pin 4** | [**D12**] <g>shift_TMR</g> | C15 | V11 | F3 | 
-| **Pin 7** | [**D13**] <g>shift_data</g> | J17 | U14 | E2 | 
-| **Pin 8** | [**B18**] | J18 | V14 | D2 | 
-| **Pin 9** | [**A18**] din[5] | K15 | T13 | H2 | 
-| **Pin 10** | [**K16**] <g>shift_simple</g>| J15 | U13 | G2 | 
-
-
-Welcome to the mopshub-seu-test wiki!
-| Month | Savings |
-| -------- | ------- |
-| January | $250 |
-| February | $80 |
-| March | $420 |
-
-
+| **Pmod Type** | **Standard** | **High-Speed** | **High-Speed** | **Standard**  | 
+| **Pin 1** | [**G13**] dout[4]      | [E15] sck_o            | [U12] sclx2      | [D4] dout[0] | 
+| **Pin 2** | [**B11**] _shift_mode_ | [E16] io1_i            | [V12] sdas       | [D3] din[0]  | 
+| **Pin 3** | [A11] din[4]           | [D15] ss_enc_out[1]    | [V10] sdas_dec   | [F4] din[2]  | 
+| **Pin 4** | [**D12**] _shift_TMR_  | [C15]                  | [**V11**] _shift_clk_  | [F3] dout[2] | 
+| **Pin 7** | [**D13**] _shift_data_ | [J17] io0_o            | [U14] sdam       | [E2] dout[1] | 
+| **Pin 8** | [B18]                  | [J18] ss_enc_out[0]    | [V14]            | [D2] din[1]  | 
+| **Pin 9** | [A18] din[5]           | [K15]                  | [T13]            | [H2] din[3]  | 
+| **Pin 10** | [**K16**] _shift_simple_ | ss_enc_out[2] [J15] | [U13]            | [G2] dout[3] | 
+</div>
+## MOPS-HUB Measurement Board
 
