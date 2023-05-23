@@ -27,5 +27,9 @@ The Arty A7 has four Pmod connectors are assigned as following:<br>
 </div>
 
 ## MOPS-HUB Measurement Board
-
 About The Board
+
+## Communication 
+The distance between the Irradiation area and the control room is a round 50 m. This requires a specific type of communication (JTAG/UART) that can travel this distance. 
+### JTAG:
+an active (not a passive) USB cable in addition to a jtag repeater  will be needed.
