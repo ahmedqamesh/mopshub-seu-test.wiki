@@ -23,7 +23,7 @@ The Arty A7 has four Pmod connectors are assigned as following:<br>
 | **Pin 7** | [**D13**] _shift_data_ | [J17] io0_o            | [U14] sdam       | [E2] dout[1] | 
 | **Pin 8** | [B18]                  | [J18] ss_enc_out[0]    | [V14]            | [D2] din[1]  | 
 | **Pin 9** | [A18] din[5]           | [K15]                  | [T13]            | [H2] din[3]  | 
-| **Pin 10** | [**K16**] _shift_simple_ | ss_enc_out[2] [J15] | [U13]            | [G2] dout[3] | 
+| **Pin 10** | [**K16**] _shift_simple_ | [J15] ss_enc_out[2] | [U13]            | [G2] dout[3] | 
 </div>
 
 ## MOPS-HUB Measurement Board
