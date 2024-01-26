@@ -39,7 +39,9 @@ The 14-pin Box connector is assigned as following:<br>
 |**Pin 5** | **_shift_clk_**  | [**P17**] AUX3N | [**D19**] IO9    | 
 </div>
 
+
 ## MOPSHub Measurement Board
+<p align="center"><img width="300" height="200"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/94f20fc8-1155-42f3-81ee-0580c0301c30"></p>
 About The Board
 
 ## Communication 
