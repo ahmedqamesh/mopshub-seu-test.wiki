@@ -34,9 +34,9 @@ The 14-pin Box connector is assigned as following:<br>
 | -- | -- | -- | 
  | **_simple_out_** /yellow | [**P15**] AUX1P [**Pin 1**] | [**A14**] IO1 [**Pin 1**]   |
 | **_tmr_out_** /brown   | [**P16**] AUX2P [**Pin 3**] | [**D15**] IO3 [**Pin 3**]   |
- | **_shift_data_** | [**R16**] AUX1N [**Pin 2**]| [**D17**] IO5   [**Pin 5**] | 
-| **_shift_mode_** | [**R17**] AUX2N [**Pin 4**]| [**A20**] IO7  [**Pin 7**]  |
- | **_shift_clk_**  | [**P17**] AUX3N [**Pin 6**] | [**D19**] IO9  [**Pin 9**]  | 
+ | **_shift_data_**/black | [**R16**] AUX1N [**Pin 2**]| [**D17**] IO5   [**Pin 5**] | 
+| **_shift_mode_**/white | [**R17**] AUX2N [**Pin 4**]| [**A20**] IO7  [**Pin 7**]  |
+ | **_shift_clk_**/blue  | [**P17**] AUX3N [**Pin 6**] | [**D19**] IO9  [**Pin 9**]  | 
 </div>
 
 
