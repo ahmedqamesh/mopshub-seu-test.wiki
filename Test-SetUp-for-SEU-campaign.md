@@ -30,13 +30,13 @@ The Arty A7 has four Pmod connectors are assigned as following:<br>
 The 14-pin Box connector is assigned as following:<br>
 <div align="center">
 
-| 14-pin Box | Signal | MOPSHub.v1/J5 | MOPSHub.v2/J5 | 
-|--| -- | -- | -- | 
-|**Pin 1** | **_simple_out_** /yellow | [**P15**] AUX1P | [**A14**] IO1    |
-|**Pin 2** | **_tmr_out_** /brown   | [**P16**] AUX2P | [**D15**] IO3    |
-|**Pin 3** | **_shift_data_** | [**R16**] AUX1N | [**D17**] IO5    | 
-|**Pin 4** | **_shift_mode_** | [**R17**] AUX2N | [**A20**] IO7    |
-|**Pin 5** | **_shift_clk_**  | [**P17**] AUX3N | [**D19**] IO9    | 
+ | Signal | MOPSHub.v1/J5 | MOPSHub.v2/J5 | 
+| -- | -- | -- | 
+ | **_simple_out_** /yellow | [**P15**] AUX1P [**Pin 1**] | [**A14**] IO1 [**Pin 1**]   |
+| **_tmr_out_** /brown   | [**P16**] AUX2P [**Pin 3**] | [**D15**] IO3 [**Pin 3**]   |
+ | **_shift_data_** | [**R16**] AUX1N [**Pin 2**]| [**D17**] IO5   [**Pin 5**] | 
+| **_shift_mode_** | [**R17**] AUX2N [**Pin 4**]| [**A20**] IO7  [**Pin 7**]  |
+ | **_shift_clk_**  | [**P17**] AUX3N [**Pin 6**] | [**D19**] IO9  [**Pin 9**]  | 
 </div>
 
 
