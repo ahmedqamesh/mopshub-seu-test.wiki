@@ -40,10 +40,7 @@ The 14-pin Box connector is assigned as following:<br>
 </div>
 
 ### MOPSHub connector
-<p align="center"><img   src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/dd4c837a-24e6-4745-8e00-4f93a16102cb"></p>
-
-### Adapter PMOD-ML14 connector
-<p align="center"><img width="300" height="200"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/a0f1ef3f-d30e-4201-a6d0-5cedc92467af"></p>
+<p align="center"><img   src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/61a3b627-dd73-4a31-b604-8c2facde1bb0"></p>
 
 ## MOPSHub Measurement Board
 
