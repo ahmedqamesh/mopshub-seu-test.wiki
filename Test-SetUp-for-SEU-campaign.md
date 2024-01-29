@@ -39,9 +39,14 @@ The 14-pin Box connector is assigned as following:<br>
  | **_shift_clk_**/blue  | [**P17**] AUX3N [**Pin 6**] | [**D19**] IO9  [**Pin 9**]  | 
 </div>
 
+### MOPSHub connector
+<p align="center"><img width="300" height="200"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/94f20fc8-1155-42f3-81ee-0580c0301c30"></p>
+
+### Adapter PMOD-ML14 connector
+<p align="center"><img width="300" height="200"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/a0f1ef3f-d30e-4201-a6d0-5cedc92467af"></p>
 
 ## MOPSHub Measurement Board
-<p align="center"><img width="300" height="200"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/94f20fc8-1155-42f3-81ee-0580c0301c30"></p>
+
 About The Board
 
 ## Communication 
