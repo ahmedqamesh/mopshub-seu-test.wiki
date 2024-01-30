@@ -20,10 +20,14 @@ The Arty A7 has four Pmod connectors are assigned as following:<br>
 | **Pin 2** | [**B11**] _shift_mode_ | [E16] io1_i            | [V12] sdas       | [D3] din[0]  | 
 | **Pin 3** | [A11] din[4]           | [D15] ss_enc_out[1]    | [V10] sdas_dec   | [F4] din[2]  | 
 | **Pin 4** | [**D12**] _shift_TMR_  | [C15]                  | [**V11**] _shift_clk_  | [F3] dout[2] | 
+| **Pin 5** | GND  | GND                  | GND | GND |
+| **Pin 6** | VCC  | VCC                  | VCC | VCC |
 | **Pin 7** | [**D13**] _shift_data_ | [J17] io0_o            | [U14] sdam       | [E2] dout[1] | 
 | **Pin 8** | [B18]                  | [J18] ss_enc_out[0]    | [V14]            | [D2] din[1]  | 
 | **Pin 9** | [A18] din[5]           | [K15]                  | [T13]            | [H2] din[3]  | 
 | **Pin 10** | [**K16**] _shift_simple_ | [J15] ss_enc_out[2] | [U13]            | [G2] dout[3] | 
+| **Pin 11** | GND  | GND                  | GND | GND |
+| **Pin 12** | VCC  | VCC                  | VCC | VCC |
 </div>
 
 ### Connection to MOPSHub Board
