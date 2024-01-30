@@ -8,8 +8,7 @@ There are three inputs: _shift_data_, _shift_mode_ and _shift_clk_, and two outp
 ## Data Generator ([Arty A7](https://digilent.com/reference/programmable-logic/arty-a7/reference-manual))
 The setup uses an ARTY board.with an ARTIX-7 FPGA as control unit (Data Generator). The input/output signals of interest are routed out using an adapter board which can assign the needed data signals from different Pmods into a 14-pin Box connector.
 
-<p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/e29c8105-dc88-43f2-8729-41ec533da798"></p>
-
+<p align="center"><img width="500" height="300"  src="https://github.com/ahmedqamesh/mopshub-seu-test/assets/8536649/3fbd183f-fd23-4d60-a7bb-a2b00bd1bd15"></p>
 
 
 The Arty A7 has four Pmod connectors are assigned as following:<br>
